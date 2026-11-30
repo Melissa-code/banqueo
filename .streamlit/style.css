@@ -1,3 +1,5 @@
+/* Home page styles */
+
 .hero-badge {
     background-color: rgba(214, 40, 40, 0.16);
     color: #ff4d4d;
@@ -22,4 +24,25 @@
     font-size: 1.15rem;
     color: #b0b3bd;
     margin-bottom: 1.5rem;
+}
+/* Red divider : functionalities section  */
+.red-divider {
+    height: 3px;
+    width: 100%;
+    margin: 2rem 0 1.5rem 0;
+    background-color: #d62828;
+    border-radius: 999px;
+}
+
+/* cards styling */
+[class*="st-key-card_"] {
+    background-color: #141414 !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 12px !important;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+[class*="st-key-card_"]:hover {
+    background-color: #1a1a1a !important;
+    border-color: rgba(214, 40, 40, 0.45) !important;
 }
