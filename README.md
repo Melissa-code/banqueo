@@ -1,13 +1,13 @@
 # Banqueo
 
 
-Banqueo est une application web de gestion bancaire simplifiée. Elle permet aux **gestionnaires** d'une agence de gérer les clients et leurs comptes et prévoit un espace **client** pour consulter ses propres comptes.
+Banqueo est une application web simplifiée de gestion bancaire. Elle permet aux **gestionnaires** d'une agence de gérer les clients et leurs comptes et prévoit un espace **client** pour consulter ses propres comptes.
 
 #### Aperçus : 
 
 | Accueil | Tableau de bord | Liste des comptes
 |:---:|:---:|:---:|
-| <img src="assets/images/banqueo_home.png" alt="Page d'accueil" width="300"> | <img src="assets/images/banqueo_dashboard.png" alt="Tableau de bord" width="300"> | <img src="assets/images/banqueo_list_accounts.png" alt="Liste de tous les comptes" width="300">
+| <img src="assets/images/banqueo_homepage.png" alt="Page d'accueil" width="300"> | <img src="assets/images/banqueo_dashboard.png" alt="Tableau de bord" width="300"> | <img src="assets/images/banqueo_list_accounts.png" alt="Liste de tous les comptes" width="300">
 
 | Ouverture d'un compte | Détail d'un compte | Compte client
 |:---:|:---:|:---:|
@@ -62,7 +62,7 @@ banqueo/
 
 ## Prérequis
 
-- Python 3.11.9
+- Python 3.13.3
 - Pip 26.2.1
 - Pour les icônes : [Material Symbols](https://fonts.google.com/icons)
 

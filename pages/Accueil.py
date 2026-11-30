@@ -73,15 +73,15 @@ st.subheader("Principales fonctionnalités")
 f1, f2, f3 = st.columns(3, gap="medium")
 
 with f1.container(border=True, height=135, key="card_clients_func1"):
-    st.markdown(":red[:material/group:] **Clients**")
+    st.markdown(":red[:material/group: ] **Clients**")
     st.caption("Fiches détaillées et recherche rapide.")
 
 with f2.container(border=True, height=135, key="card_clients_func2"):
-    st.markdown(":gray[:material/cards_stack:] **Comptes**")
+    st.markdown(":gray[:material/cards_stack: ] **Comptes**")
     st.caption("Différents types et plafonds respectés.")
 
 with f3.container(border=True, height=135, key="card_clients_func3"):
-    st.markdown(":gray[:material/payments:] **Opérations**")
+    st.markdown(":gray[:material/payments: ] **Opérations**")
     st.caption("Dépôts, retraits et historique complet.")
 
 st.divider()
