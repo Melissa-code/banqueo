@@ -97,7 +97,7 @@ pip install -r requirements.txt
 
 Il faut deux terminaux, avec le `venv` activé dans chacun.
 
-```
+```python
 # Terminal 1 : lancer l'API (port 8001)
 uvicorn api:app --reload --port 8001
 

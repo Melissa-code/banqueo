@@ -1,0 +1,25 @@
+.hero-badge {
+    background-color: rgba(214, 40, 40, 0.16);
+    color: #ff4d4d;
+    border: 1px solid rgba(214, 40, 40, 0.35);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+    line-height: 1.1;
+    color: #ffffff;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: #b0b3bd;
+    margin-bottom: 1.5rem;
+}
